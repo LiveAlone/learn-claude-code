@@ -206,7 +206,8 @@ def agent_loop(messages: list):
     """
     while True:
         response = client.chat.completions.create(
-            model="gpt-5.5",
+            # model="gpt-5.5",
+            model= "shannon-auto",
             messages=[
                 {"role": "system", "content": SYSTEM},
                 *messages
