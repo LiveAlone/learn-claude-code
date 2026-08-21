@@ -1,0 +1,19 @@
+[project]
+name = "learn-claude-code"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "yaoqijun", email = "yaoqijunmail@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=3.3.1",
+]
+
+[project.scripts]
+learn-claude-code = "learn_claude_code:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
